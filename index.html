@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Grupo Dev</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f4f6fb;
+color:#333;
+}
+
+/* HEADER */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+background:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+z-index:1000;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:#5865F2;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+font-weight:600;
+color:#444;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#5865F2;
+}
+
+/* ESPAÇO DO HEADER */
+
+.container{
+margin-top:120px;
+}
+
+/* SEÇÕES */
+
+.secao{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:80px;
+padding:120px 12%;
+}
+
+/* IMAGEM */
+
+.secao img{
+width:420px;
+border-radius:16px;
+box-shadow:0 15px 30px rgba(0,0,0,0.15);
+transition:0.4s;
+}
+
+.secao img:hover{
+transform:scale(1.05);
+}
+
+/* TEXTO */
+
+.texto{
+max-width:520px;
+}
+
+.texto h2{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.texto p{
+font-size:19px;
+line-height:1.7;
+color:#555;
+}
+
+/* BOTÕES */
+
+.botoes{
+margin-top:25px;
+display:flex;
+gap:15px;
+}
+
+.btn{
+display:flex;
+align-items:center;
+gap:8px;
+padding:12px 24px;
+border-radius:10px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:0.3s;
+}
+
+/* INSTAGRAM */
+
+.insta{
+background:linear-gradient(45deg,#e1306c,#ff7a18);
+}
+
+.insta:hover{
+transform:translateY(-3px);
+}
+
+/* DISCORD */
+
+.discord{
+background:#5865F2;
+}
+
+.discord:hover{
+transform:translateY(-3px);
+}
+
+/* FALE CONOSCO */
+
+.contato{
+text-align:center;
+padding:120px 10%;
+background:white;
+}
+
+.contato h2{
+font-size:40px;
+margin-bottom:60px;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.card{
+background:#f7f8fc;
+padding:30px;
+border-radius:15px;
+width:200px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:100px;
+height:100px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:15px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:900px){
+
+.secao{
+flex-direction:column;
+text-align:center;
+padding:80px 8%;
+}
+
+.secao img{
+width:90%;
+}
+
+.texto h2{
+font-size:34px;
+}
+
+.texto p{
+font-size:18px;
+}
+
+.botoes{
+justify-content:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo"> Canil do Goleiro Bruno</div>
+
+<nav>
+<a href="#Miguel">Miguel</a>
+<a href="#João">João</a>
+<a href="#Gustavo">Gustavo</a>
+<a href="#Maurilio">Maurilio</a>
+<a href="#contato">Contato</a>
+</nav>
+
+</header>
+
+<div class="container">
+
+<!-- Miguel -->
+
+<section class="secao" id="Miguel">
+
+<img src="miguel.jpg">
+
+<div class="texto">
+
+<h2>Miguel</h2>
+
+<p>
+Miguel gosta de estuprar e molestar as outras pessoas, é santista e namora
+seu principal hobbie é estuprar mas também gosta muito de jogar de genji no jogo chamado
+overwatch, miguel também luta muay thai, gosta de jogos de video game, cultura no geral e é programador nas horas vagas
+</p>
+
+<div class="botoes">
+
+<a href="https://www.instagram.com/miguel.ldq/" class="btn insta">
+<i class="fa-brands fa-instagram"></i>
+Instagram
+</a>
+
+<a href="https://discord.gg/YnJSHuCj" class="btn discord">
+<i class="fa-brands fa-discord"></i>
+Discord
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- João -->
+
+<section class="secao" id="João">
+
+<img src="joão.jpg">
+
+<div class="texto">
+
+<h2>João</h2>
+
+<p>
+Jão gosta de estuprar e molestar as outras pessoas, é santista e namora
+seu principal hobbie é estuprar mas também gosta muito de jogar de ISIS no jogo chamado
+overwatch
+</p>
+
+<div class="botoes">
+
+<a href="https://www.instagram.com/j1.santoss/" class="btn insta">
+<i class="fa-brands fa-instagram"></i>
+Instagram
+</a>
+
+<a href="https://discord.gg/YnJSHuCj" class="btn discord">
+<i class="fa-brands fa-discord"></i>
+Discord
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GUstavo -->
+
+<section class="secao" id="Gustavo">
+
+<img src="gustavfo 2.jpg">
+
+<div class="texto">
+
+<h2>Gustavo</h2>
+
+<p>
+GUstavo é uma pessoa com sangue de estuprador, é alguem que nasceu para isso,
+gustavo pratica muay thai, é muito forte e sempre vai na academia, gustavo tem problemas
+de controle emocional, ele nao consegue controlar o Tesao.
+</p>
+
+<div class="botoes">
+
+<a href="https://www.instagram.com/massaharu_7/" class="btn insta">
+<i class="fa-brands fa-instagram"></i>
+Instagram
+</a>
+
+<a href="https://discord.gg/YnJSHuCj" class="btn discord">
+<i class="fa-brands fa-discord"></i>
+Discord
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Maurilio -->
+
+<section class="secao" id="Maurilio">
+
+<img src="maurilio.jpg">
+
+<div class="texto">
+
+<h2>Maurilio</h2>
+
+<p>
+Maurilio é um trabalhador muito honesto e esforçado, mas todos nós temos que desestressar de vez enquanto,
+não é? maurilio tb é um estuprador para relaxar e passar o tempo, mas também, é um leito de quadrinhos,
+gosta do homem aranha e gosta de passar o tempo fazendo tier lists
+</p>
+
+<div class="botoes">
+
+<a href="https://www.instagram.com/mauriliodlc/" class="btn insta">
+<i class="fa-brands fa-instagram"></i>
+Instagram
+</a>
+
+<a href="https://discord.gg/YnJSHuCj" class="btn discord">
+<i class="fa-brands fa-discord"></i>
+Discord
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+<!-- CONTATO -->
+
+<section class="contato" id="contato">
+
+<h2>Fale Conosco</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="miguel.jpg">
+<h3>Miguel</h3>
+<p>📞(41) 99102-5893</p>
+</div>
+
+<div class="card">
+<img src="joão.jpg">
+<h3>João</h3>
+<p>📞(41) 99646-0717</p>
+</div>
+
+<div class="card">
+<img src="gustavfo 2.jpg">
+<h3>Gustavo</h3>
+<p>📞(41) 99805-7503</p>
+</div>
+
+<div class="card">
+<img src="maurilio.jpg">
+<h3>Maurilio</h3>
+<p>📞(41) 99117-9340</p>
+</div>
+
+
+
+
+</div>
+
+</section>
+
+</div>
+
+</body>
+</html>
